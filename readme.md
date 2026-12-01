@@ -33,57 +33,57 @@ Data becomes a burden when it lives in fragmented spreadsheets and stale reports
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**Artemis**](https://origamieffect.com/en/case-studies/artemis-financial-model-for-real-estate-investment-analysis-redevelopment-and-usage-scenarios/) | Financial model for real estate investment — 3 scenarios (STR, office, student housing), IRR, NPV, DSCR, stress tests | Excel · VBA · Power Query · IRR/NPV |
-| [**Themis**](https://origamieffect.com/en/case-studies/themis-multidimensional-real-estate-market-and-location-analysis/) | Multidimensional location analysis — 6,000 data points from OSM, AirROI, Google Maps, ML pricing benchmarks | Python · MySQL · LightGBM · GPT |
-| [**Iris × Themis**](https://origamieffect.com/en/case-studies/iris-themis-interactive-analytics-dashboard-for-real-estate-market/) | Interactive real estate market dashboard with real-time price analysis and STR/LTR indicators | React · MongoDB · Python · REST API |
+| [**Artemis**](https://origamieffect.com/en/portfolio/artemis-financial-model-for-real-estate-investment-analysis-redevelopment-and-usage-scenarios/) | Financial model for real estate investment — 3 scenarios (STR, office, student housing), IRR, NPV, DSCR, stress tests | Excel · VBA · Power Query · IRR/NPV |
+| [**Themis**](https://origamieffect.com/en/portfolio/themis-multidimensional-real-estate-market-and-location-analysis/) | Multidimensional location analysis — 6,000 data points from OSM, AirROI, Google Maps, ML pricing benchmarks | Python · MySQL · LightGBM · GPT |
+| [**Iris × Themis**](https://origamieffect.com/en/portfolio/iris-themis-interactive-analytics-dashboard-for-real-estate-market/) | Interactive real estate market dashboard with real-time price analysis and STR/LTR indicators | React · MongoDB · Python · REST API |
 
 ### 🌾 AgriTech & Precision Farming
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**Demeter**](https://origamieffect.com/en/case-studies/demeter/) | Financial-operational model for agriculture — ~4M Excel cells, MongoDB storage, React real-time dashboard | Excel · VBA · MongoDB · React · Python |
-| [**FarmWise**](https://origamieffect.com/en/case-studies/farmwise-farm-financial-model/) | Dairy operation model — technical milk cost to 4 decimal places, feed costs, herd operations, overhead controlling | Excel · Power Query · DAX · VBA |
-| [**LinkField**](https://origamieffect.com/en/case-studies/linkfield-en/) | Mobile app for agronomists — field activity logging flowing directly into the financial model | PowerApps · Excel · Power Query |
+| [**Demeter**](https://origamieffect.com/en/portfolio/demeter/) | Financial-operational model for agriculture — ~4M Excel cells, MongoDB storage, React real-time dashboard | Excel · VBA · MongoDB · React · Python |
+| [**FarmWise**](https://origamieffect.com/en/portfolio/farmwise-farm-financial-model/) | Dairy operation model — technical milk cost to 4 decimal places, feed costs, herd operations, overhead controlling | Excel · Power Query · DAX · VBA |
+| [**LinkField**](https://origamieffect.com/en/portfolio/linkfield-en/) | Mobile app for agronomists — field activity logging flowing directly into the financial model | PowerApps · Excel · Power Query |
 
 ### 📦 Trade, Logistics & ERP
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**Quantis**](https://origamieffect.com/en/case-studies/quantis-predictive-system/) | Analytical system for 6,000 SKUs — customer segmentation, promotion profitability, sales forecasting, margin monitoring | Python · ML · ERP Optima · Excel · VBA |
-| [**Quantis Logistics**](https://origamieffect.com/en/case-studies/quantis-logistics-en/) | Inventory management & ML order planning — optimal reorder timing without guessing | Python · ML · Excel · ERP Optima |
-| [**Quantis NBA**](https://origamieffect.com/en/case-studies/quantis-next-best-actions-en/) | Next Best Actions — daily AI recommendations for salespeople based on ERP transactions and buying behaviour | ML · Python · Excel · VBA |
+| [**Quantis**](https://origamieffect.com/en/portfolio/quantis-predictive-system/) | Analytical system for 6,000 SKUs — customer segmentation, promotion profitability, sales forecasting, margin monitoring | Python · ML · ERP Optima · Excel · VBA |
+| [**Quantis Logistics**](https://origamieffect.com/en/portfolio/quantis-logistics-en/) | Inventory management & ML order planning — optimal reorder timing without guessing | Python · ML · Excel · ERP Optima |
+| [**Quantis NBA**](https://origamieffect.com/en/portfolio/quantis-next-best-actions-en/) | Next Best Actions — daily AI recommendations for salespeople based on ERP transactions and buying behaviour | ML · Python · Excel · VBA |
 
 ### 📊 Data-Driven Company
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**Echo**](https://origamieffect.com/en/case-studies/echo-real-time-management-accounting/) | Real-time management accounting — cost classification by profit centre, project, and period as invoices arrive | Excel · VBA · Power Query · SQL |
-| [**Clio**](https://origamieffect.com/en/case-studies/clio-data-orchestration-and-automated-reporting/) | Data orchestration layer — connects ERP, spreadsheets, and operational apps; cleans and routes data without manual exports | Python · SQL · Power Query · VBA |
-| [**Iris**](https://origamieffect.com/en/case-studies/iris-interactive-visual-layer-for-your-company-data/) | Interactive visual layer — React dashboards connected to Clio and Echo, no copy-paste | React · MongoDB · REST API · DAX |
+| [**Echo**](https://origamieffect.com/en/portfolio/echo-real-time-management-accounting/) | Real-time management accounting — cost classification by profit centre, project, and period as invoices arrive | Excel · VBA · Power Query · SQL |
+| [**Clio**](https://origamieffect.com/en/portfolio/clio-data-orchestration-and-automated-reporting/) | Data orchestration layer — connects ERP, spreadsheets, and operational apps; cleans and routes data without manual exports | Python · SQL · Power Query · VBA |
+| [**Iris**](https://origamieffect.com/en/portfolio/iris-interactive-visual-layer-for-your-company-data/) | Interactive visual layer — React dashboards connected to Clio and Echo, no copy-paste | React · MongoDB · REST API · DAX |
 
 ### 🤖 AI & Automation
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**LeadFold**](https://origamieffect.com/en/case-studies/leadfold/) | Personalised sales offer in 60 seconds — AI generates a ready-to-send proposal from client parameters | Excel · VBA · GPT API · Word |
-| [**HeadShot Haven — Recommendations**](https://origamieffect.com/en/case-studies/headshot-haven-gaming-tracker-oraz-orkiestracja-danych/) | API data orchestration + AI — automatic session detection, stats processing, personalised GPT recommendations | Python · REST API · GPT · MongoDB |
-| [**HeadShot Haven — Time Logging**](https://origamieffect.com/en/case-studies/headshot-haven/) | Automatic game-time logging — ML session classification and activity pattern detection | Python · ML · API · Excel |
+| [**LeadFold**](https://origamieffect.com/en/portfolio/leadfold/) | Personalised sales offer in 60 seconds — AI generates a ready-to-send proposal from client parameters | Excel · VBA · GPT API · Word |
+| [**HeadShot Haven — Recommendations**](https://origamieffect.com/en/portfolio/headshot-haven-gaming-tracker-oraz-orkiestracja-danych/) | API data orchestration + AI — automatic session detection, stats processing, personalised GPT recommendations | Python · REST API · GPT · MongoDB |
+| [**HeadShot Haven — Time Logging**](https://origamieffect.com/en/portfolio/headshot-haven/) | Automatic game-time logging — ML session classification and activity pattern detection | Python · ML · API · Excel |
 
 ### 🚀 Startups & Business Scaling
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**Startup FX Platform**](https://origamieffect.com/en/case-studies/model-finansowy-dla-startupu/) | 7-year financial model for a currency exchange platform — bottom-up projections, scenario analysis, investor-ready | Excel · VBA · DCF · Scenarios |
-| [**Mobile App Model**](https://origamieffect.com/en/case-studies/model-finansowy-aplikacji-mobilnej/) | Financial model for a tech product — subscription & ad revenue, unit economics, cash runway and burn rate | Excel · Unit Economics · DCF |
-| [**VoD Platform Model**](https://origamieffect.com/en/case-studies/model-finansowy-projektu-inwestycyjnego-dla-uslug-vod/) | ROI model for a cable operator launching VoD — churn analysis, investment profitability, payback period | Excel · VBA · ROI · Scenarios |
+| [**Startup FX Platform**](https://origamieffect.com/en/portfolio/model-finansowy-dla-startupu/) | 7-year financial model for a currency exchange platform — bottom-up projections, scenario analysis, investor-ready | Excel · VBA · DCF · Scenarios |
+| [**Mobile App Model**](https://origamieffect.com/en/portfolio/model-finansowy-aplikacji-mobilnej/) | Financial model for a tech product — subscription & ad revenue, unit economics, cash runway and burn rate | Excel · Unit Economics · DCF |
+| [**VoD Platform Model**](https://origamieffect.com/en/portfolio/model-finansowy-projektu-inwestycyjnego-dla-uslug-vod/) | ROI model for a cable operator launching VoD — churn analysis, investment profitability, payback period | Excel · VBA · ROI · Scenarios |
 
 ### 📈 Business Intelligence & Reporting
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**FX Platform BI**](https://origamieffect.com/en/case-studies/business-intelligence-dla-internetowej-platformy-wymiany-walut/) | BI system for 15,000 transactions — rate monitoring, spread analysis, compliance reporting, customer segmentation | Excel · MySQL · VBA · Power Query |
-| [**Registration Monitoring**](https://origamieffect.com/en/case-studies/monitoring-rejestracji-kont-w-portalu-internetowym/) | Account registration tracking — acquisition sources, CAC, LTV, cohort analysis for marketing optimisation | Excel · SQL · Power Query |
-| [**GA API Report**](https://origamieffect.com/en/case-studies/raport-w-excel-wykorzystujacy-api-google-analytics/) | Automated Excel report from Google Analytics API — traffic, conversions, user behaviour for marketing and management | Excel · VBA · GA API · Power Query |
+| [**FX Platform BI**](https://origamieffect.com/en/portfolio/business-intelligence-dla-internetowej-platformy-wymiany-walut/) | BI system for 15,000 transactions — rate monitoring, spread analysis, compliance reporting, customer segmentation | Excel · MySQL · VBA · Power Query |
+| [**Registration Monitoring**](https://origamieffect.com/en/portfolio/monitoring-rejestracji-kont-w-portalu-internetowym/) | Account registration tracking — acquisition sources, CAC, LTV, cohort analysis for marketing optimisation | Excel · SQL · Power Query |
+| [**GA API Report**](https://origamieffect.com/en/portfolio/raport-w-excel-wykorzystujacy-api-google-analytics/) | Automated Excel report from Google Analytics API — traffic, conversions, user behaviour for marketing and management | Excel · VBA · GA API · Power Query |
 
 ---
 
@@ -112,4 +112,4 @@ One meeting is enough to define the scope. No long onboarding, no multiple round
 ## 📬 Contact
 
 **Website:** [origamieffect.com](https://origamieffect.com/en/)  
-**Portfolio:** [origamieffect.com/en/portfolio-en](https://origamieffect.com/en/portfolio-en/)
+**Portfolio:** [origamieffect.com/en/portfolio-en](https://origamieffect.com/en/portfolio/)
